@@ -34,11 +34,17 @@ gtag('config', 'G-J80TRKBMB0');`,
     },
   },
 
-  // 内置 fonts 模块的远程字体源在构建期不可达且非必需(站点使用系统字体栈),直接关闭
+  // 内置 fonts 模块的远程字体源在构建期不可达且非必需(站点使用系统字体栈),全部关闭
+  // 仅保留 local;注意 @nuxt/fonts 有解析结果缓存(node_modules/.cache/nuxt/fonts),改配置后需清缓存
   fonts: {
     providers: {
       google: false,
       googleicons: false,
+      bunny: false,
+      fontshare: false,
+      adobe: false,
+      fontsource: false,
+      npm: false,
     },
   },
 
