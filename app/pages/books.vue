@@ -1,22 +1,13 @@
 <script setup lang="ts">
-const { title } = useAppConfig()
+import { books } from '~/data/books'
 
-const booksData = (await import('~/data/books.json')).default
+const { title } = useAppConfig()
 
 usePageSeo({
   title: `阅读 - ${title}`,
   description: '文章与书籍的摘录收藏',
   path: '/books',
 })
-
-interface BookItem {
-  title: string
-  url: string
-  source?: string
-  quotes: string[]
-}
-
-const books = booksData as BookItem[]
 </script>
 
 <template>

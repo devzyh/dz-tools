@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
+import { regexReferences } from './reference'
 
 const pattern = useCachedText('dz-tools-regex-pattern', '')
 const testText = useCachedText('dz-tools-regex-text', '')
@@ -186,62 +187,10 @@ function escapeHtml(text: string) {
     <div class="regex-reference">
       <div class="section-title">常用参考</div>
       <div class="ref-grid">
-        <div class="ref-card">
-          <div class="ref-card-title">元字符</div>
+        <div v-for="section in regexReferences" :key="section.title" class="ref-card">
+          <div class="ref-card-title">{{ section.title }}</div>
           <table class="ref-table">
-            <tr
-              v-for="item in [
-                ['.', '任意字符（除换行）'],
-                ['^', '字符串开始'],
-                ['$', '字符串结束'],
-                ['*', '0次或多次'],
-                ['+', '1次或多次'],
-                ['?', '0次或1次'],
-              ]"
-              :key="item[0]"
-            >
-              <td>
-                <code>{{ item[0] }}</code>
-              </td>
-              <td>{{ item[1] }}</td>
-            </tr>
-          </table>
-        </div>
-        <div class="ref-card">
-          <div class="ref-card-title">字符类</div>
-          <table class="ref-table">
-            <tr
-              v-for="item in [
-                ['\\d', '数字 [0-9]'],
-                ['\\D', '非数字'],
-                ['\\w', '单词字符'],
-                ['\\W', '非单词字符'],
-                ['\\s', '空白字符'],
-                ['\\S', '非空白字符'],
-              ]"
-              :key="item[0]"
-            >
-              <td>
-                <code>{{ item[0] }}</code>
-              </td>
-              <td>{{ item[1] }}</td>
-            </tr>
-          </table>
-        </div>
-        <div class="ref-card">
-          <div class="ref-card-title">量词</div>
-          <table class="ref-table">
-            <tr
-              v-for="item in [
-                ['{n}', '恰好n次'],
-                ['{n,}', '至少n次'],
-                ['{n,m}', 'n到m次'],
-                ['(?=...)', '前瞻断言'],
-                ['(?!...)', '负前瞻'],
-                ['(?:...)', '非捕获组'],
-              ]"
-              :key="item[0]"
-            >
+            <tr v-for="item in section.items" :key="item[0]">
               <td>
                 <code>{{ item[0] }}</code>
               </td>
@@ -360,7 +309,7 @@ function escapeHtml(text: string) {
   padding: 12px 14px;
   border: 1px solid var(--ui-border-accented);
   border-radius: 8px;
-  background: var(--ui-bg-muted);
+  background: var(--ui-bg-elevated);
   font-family: 'Consolas', 'Monaco', monospace;
   font-size: 13px;
   line-height: 1.8;

@@ -14,7 +14,7 @@ a {
   text-decoration: none;
 }
 
-// 工具页全屏态(useToolFullscreen 由 [...slug].vue 挂在 .slug-page 上):
+// 工具页全屏态(useToolFullscreen 由 ToolPage.vue 挂在 .slug-page 上):
 // 面包屑行保留以承载退出按钮,标题/描述隐藏,内容区占满剩余空间
 .slug-page.tool-fullscreen {
   position: fixed;

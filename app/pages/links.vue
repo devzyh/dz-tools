@@ -1,27 +1,13 @@
 <script setup lang="ts">
-const { title } = useAppConfig()
+import { linkGroups } from '~/data/links'
 
-const linksData = (await import('~/data/links.json')).default
+const { title } = useAppConfig()
 
 usePageSeo({
   title: `链接 - ${title}`,
   description: `${title} 收录的实用链接`,
   path: '/links',
 })
-
-interface LinkItem {
-  title: string
-  href: string
-  description: string
-  icon?: string
-}
-
-interface LinkGroup {
-  title: string
-  links: LinkItem[]
-}
-
-const linkGroups = linksData as LinkGroup[]
 
 function hideDefaultIcon(img: HTMLImageElement) {
   const svg = img.nextElementSibling

@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
+import { tools } from '~/data/tools'
+import { linkGroups } from '~/data/links'
 
 defineProps<{ compact?: boolean }>()
 
 const route = useRoute()
-const { allTools } = useToolRegistry()
-const linksData = (await import('~/data/links.json')).default
 
 interface SearchItem {
   title: string
@@ -15,20 +15,21 @@ interface SearchItem {
 }
 
 const allSearchItems = computed(() => [
-  ...allTools.map((tool) => ({
-    title: tool.meta.title,
-    description: tool.meta.description,
-    path: `/${tool.slug}`,
-    type: 'tool' as const,
-  })),
-  ...(linksData as { links: { title: string; href: string; description?: string }[] }[]).flatMap(
-    (group) =>
-      group.links.map((link) => ({
-        title: link.title,
-        description: link.description ?? '',
-        path: link.href,
-        type: 'link' as const,
-      })),
+  ...tools
+    .filter((tool) => !tool.hidden)
+    .map((tool) => ({
+      title: tool.title,
+      description: tool.description,
+      path: `/${tool.slug}`,
+      type: 'tool' as const,
+    })),
+  ...linkGroups.flatMap((group) =>
+    group.links.map((link) => ({
+      title: link.title,
+      description: link.description ?? '',
+      path: link.href,
+      type: 'link' as const,
+    })),
   ),
 ])
 

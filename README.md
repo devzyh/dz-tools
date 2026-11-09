@@ -16,39 +16,40 @@
 
 ```
 app/
-├── components/          # 公共组件
-├── composables/         # 组合式函数
+├── components/          # 公共组件（含 ToolPage/GroupPage 布局壳）
+├── composables/         # 组合式函数（含 useToolPage/useGroupPage 页面入口）
+├── data/                # 站点数据（tools.ts 工具清单、links.ts 友链、books.ts 阅读）
 ├── assets/css/main.css  # Tailwind + Nuxt UI 主题入口
 ├── styles/index.scss    # 全局样式
 ├── layouts/
 │   └── default.vue      # 默认布局
-├── pages/               # 页面路由
+├── pages/               # 固定页面路由（每个工具/分组一个薄壳）
 │   ├── index.vue        # 首页
 │   ├── about.vue        # 关于
 │   ├── links.vue        # 友情链接
-│   └── [...slug].vue    # 动态路由（工具页面）
-├── tools/               # 工具实现（22 个工具，6 个分组）
-│   ├── registry.ts      # 自动注册路由
-│   ├── types.ts         # 类型定义
+│   ├── books.vue        # 阅读
+│   ├── web.vue 等       # 分组页薄壳
+│   └── json.vue 等      # 工具页薄壳（与工具清单 slug 一一对应）
+├── tools/               # 工具实现（23 个工具，6 个分组，不含路由）
 │   ├── converter/       # 转换器（base64、convert、timestamp、unicode）
 │   ├── crypto/          # 加解密（crypto、hash）
 │   ├── developer/       # 开发工具（cron、json、regex、xml、xslt）
-│   ├── loghub/          # 通天晓（groovy-sql-json、oly-crypt）
-│   ├── text/            # 文本处理（count-text、diff、extract-text、join-text、password、sort-text）
+│   ├── loghub/          # 通天晓（groovy-sql-json、oly-crypt，hidden 分组）
+│   ├── text/            # 文本处理（count-text、diff、extract-text、join-text、markdown、password、sort-text）
 │   └── web/             # Web 工具（bandwidth、html、myip）
 ├── app.vue              # 根组件
 ├── app.config.ts        # 应用配置
-└── error.vue            # 错误页面
+└── error.vue            # 错误页面（含 404）
 server/
-├── api/__sitemap__/urls.ts  # Sitemap API
-└── routes/ip.ts             # IP 查询接口
+└── routes/ip.ts         # IP 查询接口
 nuxt.config.ts           # Nuxt 配置
 ```
 
 - **Hybrid 渲染**：页面 SSG 预渲染 + API Serverless
 - **源码目录**：`app/`，`~` 别名解析到 `app/`
-- **两层目录约定**：`tools/converter/base64/` → 路径 `/base64`，分组 `converter/`，自动推导
-- **工具注册表**：`app/tools/registry.ts` 扫描各目录 `meta.ts`，自动构建路由映射
+- **工具三件套**：新增一个工具 = `tools/{group}/{tool}/tool.vue` 实现 + `data/tools.ts` 清单登记一行 + `pages/{tool}.vue` 薄壳
+- **工具清单**：`app/data/tools.ts` 是分组/工具元数据的唯一来源，首页、搜索、分组页、SEO 均消费它
+- **布局壳**：`ToolPage.vue`（面包屑/标题/全屏/ClientOnly 边界）与 `GroupPage.vue`（分组卡片列表）承接公共布局，薄壳页面只做入口
 - **统一短路径**：所有页面使用最短路径，无 `/tools/` 前缀
 
 ## 开发命令

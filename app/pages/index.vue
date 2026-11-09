@@ -1,7 +1,9 @@
 <script setup lang="ts">
+import { getVisibleGroups } from '~/data/tools'
+
 const { title, description } = useAppConfig()
 
-const { allGroups } = useToolRegistry()
+const groups = getVisibleGroups()
 
 usePageSeo({
   title: `${title} - 开发者在线工具`,
@@ -12,25 +14,25 @@ usePageSeo({
 
 <template>
   <div class="home-page">
-    <div v-for="group in allGroups" :key="group.slug" class="tool-group">
+    <div v-for="group in groups" :key="group.slug" class="tool-group">
       <div class="group-header">
-        <NuxtLink :to="`/${group.slug}`" class="group-title">{{ group.meta.title }}</NuxtLink>
-        <span v-if="group.meta.description" class="group-desc">{{ group.meta.description }}</span>
+        <NuxtLink :to="`/${group.slug}`" class="group-title">{{ group.title }}</NuxtLink>
+        <span v-if="group.description" class="group-desc">{{ group.description }}</span>
         <span class="group-count">{{ group.tools.length }}</span>
       </div>
       <div class="tool-grid">
         <ToolCard
           v-for="tool in group.tools"
           :key="tool.slug"
-          :title="tool.meta.title"
-          :description="tool.meta.description"
+          :title="tool.title"
+          :description="tool.description"
           :href="`/${tool.slug}`"
-          :icon="tool.meta.icon"
+          :icon="tool.icon"
         />
       </div>
     </div>
 
-    <UEmpty v-if="allGroups.length === 0" icon="i-ep-box" description="暂无工具" />
+    <UEmpty v-if="groups.length === 0" icon="i-ep-box" description="暂无工具" />
   </div>
 </template>
 
