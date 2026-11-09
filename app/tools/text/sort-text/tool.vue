@@ -107,7 +107,7 @@ function copy() {
 }
 
 .config-card {
-  background: var(--ui-bg-muted);
+  background: var(--ui-bg-elevated);
   border: 1px solid var(--ui-border);
   border-radius: 8px;
   padding: 20px;

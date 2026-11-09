@@ -184,7 +184,7 @@ function applyPreset(value: string) {
   font-size: 13px;
   font-weight: 500;
   color: var(--ui-text-muted);
-  background: var(--ui-bg-muted);
+  background: var(--ui-bg-accented);
   border-bottom: 1px solid var(--ui-border);
 }
 
