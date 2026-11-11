@@ -105,7 +105,7 @@ onMounted(async () => {
     import('vditor/dist/index.css'),
   ])
   editor = new VditorCtor(editorContainer.value, {
-    cdn: '/vditor',
+    cdn: '/assets/vditor',
     mode: 'ir',
     theme: colorMode.value === 'dark' ? 'dark' : 'classic',
     cache: { enable: false },

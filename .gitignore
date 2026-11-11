@@ -11,7 +11,7 @@ dist
 node_modules
 
 # Vditor runtime assets (copied by dev/build scripts)
-public/vditor
+public/assets/vditor
 
 # Logs
 logs
