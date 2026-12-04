@@ -71,3 +71,6 @@ pnpm preview
 ## 部署方式
 
 默认输出 Node.js 服务端，页面使用 SSG 预渲染，API 路由按部署平台运行。通过 `NITRO_PRESET` 环境变量可切换到其他平台（如 `vercel`、`netlify`、`docker`）。
+
+- **生产（Docker）**：运行时基于 `oven/bun` 镜像以 Bun 启动 Nitro 产物，构建阶段仍使用 Node + pnpm
+- **本地开发**：保持 Node，`pnpm dev` / `pnpm preview` 与生产运行同一份 `.output` 产物

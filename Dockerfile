@@ -18,8 +18,8 @@ COPY . .
 RUN pnpm build
 
 # ---- runner ----
-# 干净镜像,不含源码与 node_modules,仅保留 standalone 产物
-FROM node:24-alpine AS runner
+# 生产用 Bun 运行时启动 Nitro 产物(兼容 node-server 输出),干净镜像不含源码与 node_modules
+FROM oven/bun:1-alpine AS runner
 
 WORKDIR /app
 
@@ -32,4 +32,4 @@ ENV NODE_ENV=production
 
 EXPOSE 3000
 
-CMD ["node", ".output/server/index.mjs"]
+CMD ["bun", ".output/server/index.mjs"]
