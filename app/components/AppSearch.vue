@@ -105,7 +105,7 @@ function handleNavigate(item: SearchItem) {
       v-model="query"
       :placeholder="$t('search.placeholder')"
       icon="i-ep-search"
-      class="rounded-full"
+      class="rounded-full w-full"
       @focus="showDropdown = true"
       @keydown="handleKeydown"
     />
