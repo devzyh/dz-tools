@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /loghub/
 Sitemap: https://devzyh.cn/sitemap.xml

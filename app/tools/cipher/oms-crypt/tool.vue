@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 
 // 密钥为敏感字段,不参与缓存
-const input = useCachedText('dz-tools-oly-crypt-input', '')
+const input = useCachedText('dz-tools-oms-crypt-input', '')
 const key = ref('')
 const output = ref('')
 const showCode = ref(false)

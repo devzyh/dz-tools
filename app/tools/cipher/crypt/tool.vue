@@ -2,8 +2,8 @@
 import { ref } from 'vue'
 
 // 密钥为敏感字段,不参与缓存
-const algorithm = useCachedRef('dz-tools-crypto-algorithm', 'AES')
-const input = useCachedText('dz-tools-crypto-input', '')
+const algorithm = useCachedRef('dz-tools-crypt-algorithm', 'AES')
+const input = useCachedText('dz-tools-crypt-input', '')
 const key = ref('')
 const output = ref('')
 const message = useMessage()

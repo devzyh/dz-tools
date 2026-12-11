@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const { group, tools } = useGroupPage('loghub')
+const { group, tools } = useGroupPage('cipher')
 </script>
 
 <template>

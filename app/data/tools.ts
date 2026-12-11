@@ -38,10 +38,10 @@ export interface GroupWithTools extends GroupMeta {
 export const groups: GroupMeta[] = [
   { slug: 'web', title: 'Web', description: null, sort: 1 },
   { slug: 'developer', title: '开发工具', description: null, sort: 2 },
-  { slug: 'crypto', title: '加解密', description: null, sort: 3 },
+  // slug 不能与工具重名（如工具 crypto），否则首页分组跳转与工具页路由冲突
+  { slug: 'cipher', title: '加解密', description: null, sort: 3 },
   { slug: 'text', title: '文本', description: null, sort: 4 },
   { slug: 'converter', title: '转换器', description: null, sort: 5 },
-  { slug: 'loghub', title: '通天晓', description: null, sort: 6, hidden: true },
 ]
 
 /** 工具清单 */
@@ -57,8 +57,9 @@ export const tools: ToolMeta[] = [
   { slug: 'cron', group: 'developer', title: 'Cron表达式', description: 'Quartz Cron表达式解析与执行时间计算（仅支持6位格式）', sort: 4, icon: 'Timer' },
   { slug: 'regex', group: 'developer', title: '正则测试', description: '正则表达式在线测试工具，支持匹配高亮、捕获组、位置展示', sort: 5, icon: 'Search', showHeader: false },
   // 加解密
-  { slug: 'crypto', group: 'crypto', title: '文本加解密', description: '常用加解密算法测试', sort: 1, icon: 'Lock' },
-  { slug: 'hash', group: 'crypto', title: '哈希文本', description: '计算文本常用哈希算法结果', sort: 2, icon: 'Lock' },
+  { slug: 'crypt', group: 'cipher', title: '文本加解密', description: '常用加解密算法测试', sort: 1, icon: 'Lock' },
+  { slug: 'hash', group: 'cipher', title: '哈希文本', description: '计算文本常用哈希算法结果', sort: 2, icon: 'Lock' },
+  { slug: 'oms-crypt', group: 'cipher', title: 'OMS加解密', description: 'OMS文本加解密，AES/ECB模式，密钥通过SHA1PRNG派生', sort: 3, icon: 'Lock' },
   // 文本
   { slug: 'diff', group: 'text', title: '文本差异', description: '对比两个文本的内容，高亮显示差异并支持合并', sort: 1, icon: 'Document', showHeader: false },
   { slug: 'password', group: 'text', title: '随机密码', description: '生成随机密码，支持自定义字符集、长度范围、批量生成', sort: 2, icon: 'Lock' },
@@ -72,9 +73,6 @@ export const tools: ToolMeta[] = [
   { slug: 'convert', group: 'converter', title: '格式转换', description: 'JSON、XML、YAML 格式互转', sort: 2, icon: 'Sort' },
   { slug: 'timestamp', group: 'converter', title: '时间戳', description: 'Unix时间戳与日期时间互转', sort: 3, icon: 'Clock', showHeader: false },
   { slug: 'unicode', group: 'converter', title: 'Unicode字符', description: '字符和Unicode编码互相转换', sort: 6, icon: 'Search' },
-  // 通天晓（hidden 分组：不进首页，分组页与工具页仍可达）
-  { slug: 'groovy-sql-json', group: 'loghub', title: 'Groovy转SQL', description: 'Groovy实体类转MySQL建表语句和界面JSON', sort: 2 },
-  { slug: 'oly-crypt', group: 'loghub', title: 'OLY加解密', description: 'OLY文本加解密，AES/ECB模式，密钥通过SHA1PRNG派生', sort: 3, icon: 'Lock' },
 ]
 
 /**
