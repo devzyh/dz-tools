@@ -20,10 +20,6 @@ README.md
 .env
 .env.*
 
-# AI 与工具
-.agents
-.codegraph
-
 # 杂项
 *.png
 *.log
