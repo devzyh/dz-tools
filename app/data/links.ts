@@ -15,8 +15,32 @@ export interface LinkGroup {
 /** 友链数据（按展示顺序排列） */
 export const linkGroups: LinkGroup[] = [
   {
-    title: 'AI大模型',
+    title: '人工智能',
     links: [
+      {
+        title: 'Spring AI',
+        href: 'https://spring.io/projects/spring-ai',
+        description: 'Spring生态的AI框架',
+        icon: 'https://spring.io/favicon.svg',
+      },
+      {
+        title: 'LangGraph4j',
+        href: 'https://github.com/langgraph4j/langgraph4j',
+        description: '用图编排构建多智能体应用',
+        icon: 'https://github.com/favicon.ico',
+      },
+      {
+        title: 'AgentScope',
+        href: 'https://docs.agentscope.io/zh',
+        description: '阿里开源的多智能体框架',
+        icon: 'https://docs.agentscope.io/mintlify-assets/_mintlify/favicons/agentscope-ai-786677c7/1CzZcOuOvJAMkPRv/_generated/favicon/favicon.ico',
+      },
+      {
+        title: 'Dify',
+        href: 'https://dify.ai',
+        description: '打造生产级Agentic工作流',
+        icon: 'https://framerusercontent.com/images/5DjvEqzd8wAijK6D0yeFokYMteE.svg',
+      },
       {
         title: 'MCPWorld',
         href: 'https://www.mcpworld.com/',
@@ -36,46 +60,16 @@ export const linkGroups: LinkGroup[] = [
         icon: 'https://ollama.com/public/icon-64x64.png',
       },
       {
-        title: 'Spring AI',
-        href: 'https://spring.io/projects/spring-ai',
-        description: 'Spring生态的AI框架',
-        icon: 'https://spring.io/favicon.svg',
-      },
-      {
-        title: 'LangChain4j',
-        href: 'https://docs.langchain4j.dev',
-        description: '用LLMs增强Java程序',
-        icon: 'https://docs.langchain4j.dev/img/favicon.ico',
-      },
-      {
-        title: 'AgentScope',
-        href: 'https://docs.agentscope.io/zh',
-        description: '阿里开源的多智能体框架',
-        icon: 'https://docs.agentscope.io/mintlify-assets/_mintlify/favicons/agentscope-ai-786677c7/1CzZcOuOvJAMkPRv/_generated/favicon/favicon.ico',
-      },
-      {
-        title: 'Dify',
-        href: 'https://dify.ai',
-        description: '打造生产级Agentic工作流',
-        icon: 'https://framerusercontent.com/images/5DjvEqzd8wAijK6D0yeFokYMteE.svg',
+        title: 'Hugging Face',
+        href: 'https://huggingface.co',
+        description: '人工智能社区构建未来',
+        icon: 'https://huggingface.co/front/assets/huggingface_logo-noborder.svg',
       },
       {
         title: 'Arena',
         href: 'https://arena.ai/leaderboard/',
         description: '大模型的测评机构',
         icon: 'https://arena.ai/images/favicon-rebrand.svg',
-      },
-      {
-        title: 'OpenRouter',
-        href: 'https://openrouter.ai/',
-        description: '大模型 API 聚合平台',
-        icon: 'https://openrouter.ai/favicon.ico',
-      },
-      {
-        title: 'Hugging Face',
-        href: 'https://huggingface.co',
-        description: '人工智能社区构建未来',
-        icon: 'https://huggingface.co/front/assets/huggingface_logo-noborder.svg',
       },
       {
         title: 'Coding Plan 对比',
@@ -101,16 +95,10 @@ export const linkGroups: LinkGroup[] = [
         icon: 'https://app.diagrams.net/favicon.ico',
       },
       {
-        title: '正则表达式',
-        href: 'https://regex101.com',
-        description: '编程语言正则表达式测试器',
-        icon: 'https://regex101.com/favicon.ico',
-      },
-      {
         title: 'Z-Library',
-        href: 'https://zh.zlib.by/',
+        href: 'https://zh.z-lib.by/',
         description: '世界上最大的电子图书馆（科学上网）',
-        icon: 'https://zh.zlib.by/favicon.ico',
+        icon: 'https://zh.z-lib.by/favicon.ico',
       },
       {
         title: 'Smallpdf',
@@ -125,10 +113,16 @@ export const linkGroups: LinkGroup[] = [
         icon: 'https://gitee.com/favicon.ico',
       },
       {
-        title: 'OHTTPS',
-        href: 'https://ohttps.com',
-        description: '免费SSL证书、自动化更新、部署、监控',
-        icon: 'https://ohttps.com/favicon.ico',
+        title: '正则表达式',
+        href: 'https://regex101.com',
+        description: '编程语言正则表达式测试器',
+        icon: 'https://regex101.com/favicon.ico',
+      },
+      {
+        title: 'LinuxMirrors',
+        href: 'https://linuxmirrors.cn',
+        description: '一键脚本使换源更简单',
+        icon: 'https://linuxmirrors.cn/assets/favicon.ico',
       },
       {
         title: 'SQLPub',
@@ -143,12 +137,6 @@ export const linkGroups: LinkGroup[] = [
         icon: 'https://www.racent.com/static/favicon.ico',
       },
       {
-        title: 'LinuxMirrors',
-        href: 'https://linuxmirrors.cn',
-        description: '一键脚本使换源更简单',
-        icon: 'https://linuxmirrors.cn/assets/favicon.ico',
-      },
-      {
         title: '高性价比人生指南',
         href: 'https://eternity4719.github.io/HowToLiveBetter/',
         description: '用最少的钱、时间和精力换回寿命、金钱和人身自由',
@@ -159,18 +147,6 @@ export const linkGroups: LinkGroup[] = [
   {
     title: '文档链接',
     links: [
-      {
-        title: 'On Java 8',
-        href: 'https://gitee.com/lingcoder/OnJava8/tree/1ef7ec48e492862300e667e24c245e9b3a5ccd98',
-        description: '《On Java 8》中文版',
-        icon: 'https://gitee.com/favicon.ico',
-      },
-      {
-        title: 'Java8文档',
-        href: 'https://docs.oracle.com/javase/8/docs/api',
-        description: 'Java8官方文档',
-        icon: 'https://docs.oracle.com/favicon.ico',
-      },
       {
         title: 'Java规范',
         href: 'https://docs.oracle.com/javase/specs/index.html',
@@ -196,6 +172,12 @@ export const linkGroups: LinkGroup[] = [
         icon: '/logo.svg',
       },
       {
+        title: 'TypeScript教程',
+        href: 'https://ts.xcatliu.com',
+        description: '循序渐进的理解TypeScript',
+        icon: 'https://ts.xcatliu.com/favicon.png',
+      },
+      {
         title: 'Web开发技术',
         href: 'https://developer.mozilla.org/zh-CN/docs/Web',
         description: '面向Web开发者的文档',
@@ -212,18 +194,6 @@ export const linkGroups: LinkGroup[] = [
         href: 'https://github.com/alibaba/p3c',
         description: '阿里巴巴Java开发手册',
         icon: 'https://github.com/favicon.ico',
-      },
-      {
-        title: 'OI Wiki',
-        href: 'https://oi-wiki.org',
-        description: '编程竞赛知识整合站点',
-        icon: 'https://oi-wiki.org/favicon.ico',
-      },
-      {
-        title: 'TypeScript教程',
-        href: 'https://ts.xcatliu.com',
-        description: '循序渐进的理解TypeScript',
-        icon: 'https://ts.xcatliu.com/favicon.png',
       },
     ],
   },
@@ -259,12 +229,6 @@ export const linkGroups: LinkGroup[] = [
         href: 'https://icyfenix.cn',
         description: '构建可靠的大型分布式系统',
         icon: 'https://icyfenix.cn/favicon.ico',
-      },
-      {
-        title: '小傅哥博客',
-        href: 'https://bugstack.cn',
-        description: '小傅哥bugstack虫洞栈',
-        icon: 'https://bugstack.cn/favicon.ico',
       },
       {
         title: '美团技术团队',
