@@ -18,22 +18,22 @@ export const linkGroups: LinkGroup[] = [
     title: '人工智能',
     links: [
       {
+        title: 'AgentScope',
+        href: 'https://docs.agentscope.io/zh',
+        description: '阿里开源的多智能体框架',
+        icon: 'https://docs.agentscope.io/mintlify-assets/_mintlify/favicons/agentscope-ai-786677c7/1CzZcOuOvJAMkPRv/_generated/favicon/favicon.ico',
+      },
+      {
         title: 'Spring AI',
         href: 'https://spring.io/projects/spring-ai',
         description: 'Spring生态的AI框架',
         icon: 'https://spring.io/favicon.svg',
       },
       {
-        title: 'LangGraph4j',
-        href: 'https://github.com/langgraph4j/langgraph4j',
-        description: '用图编排构建多智能体应用',
+        title: 'LangChain4j',
+        href: 'https://docs.langchain4j.dev/',
+        description: 'Java 的 LLM 应用开发框架',
         icon: 'https://github.com/favicon.ico',
-      },
-      {
-        title: 'AgentScope',
-        href: 'https://docs.agentscope.io/zh',
-        description: '阿里开源的多智能体框架',
-        icon: 'https://docs.agentscope.io/mintlify-assets/_mintlify/favicons/agentscope-ai-786677c7/1CzZcOuOvJAMkPRv/_generated/favicon/favicon.ico',
       },
       {
         title: 'Dify',
@@ -66,10 +66,28 @@ export const linkGroups: LinkGroup[] = [
         icon: 'https://huggingface.co/front/assets/huggingface_logo-noborder.svg',
       },
       {
+        title: 'FDEChina',
+        href: 'https://fdechina.ai/',
+        description: '连接企业AI转型与真实落地',
+        icon: 'https://fdechina.ai/favicon.svg',
+      },
+      {
+        title: 'AI Agent Handbook',
+        href: 'https://aliyun.github.io/ai-agent-handbook/',
+        description: '开源 Agent 工程手册',
+        icon: 'https://aliyun.github.io/ai-agent-handbook/handbook-ui/assets/mark.svg',
+      },
+      {
         title: 'Arena',
         href: 'https://arena.ai/leaderboard/',
         description: '大模型的测评机构',
         icon: 'https://arena.ai/images/favicon-rebrand.svg',
+      },
+      {
+        title: 'AIHOT',
+        href: 'https://aihot.news/',
+        description: '每日精选 AI 热点与大模型资讯',
+        icon: 'https://aihot.news/favicon.ico',
       },
       {
         title: 'Coding Plan 对比',
@@ -172,6 +190,18 @@ export const linkGroups: LinkGroup[] = [
         icon: '/logo.svg',
       },
       {
+        title: 'Java开发手册',
+        href: 'https://github.com/alibaba/p3c',
+        description: '阿里巴巴Java开发手册',
+        icon: 'https://github.com/favicon.ico',
+      },
+      {
+        title: 'Arthas文档',
+        href: 'https://arthas.aliyun.com/doc/quick-start.html',
+        description: 'Alibaba开源的Java诊断工具',
+        icon: 'https://arthas.aliyun.com/images/favicon.ico',
+      },
+      {
         title: 'TypeScript教程',
         href: 'https://ts.xcatliu.com',
         description: '循序渐进的理解TypeScript',
@@ -182,18 +212,6 @@ export const linkGroups: LinkGroup[] = [
         href: 'https://developer.mozilla.org/zh-CN/docs/Web',
         description: '面向Web开发者的文档',
         icon: 'https://developer.mozilla.org/favicon.ico',
-      },
-      {
-        title: 'Arthas文档',
-        href: 'https://arthas.aliyun.com/doc/quick-start.html',
-        description: 'Alibaba开源的Java诊断工具',
-        icon: 'https://arthas.aliyun.com/images/favicon.ico',
-      },
-      {
-        title: 'Java开发手册',
-        href: 'https://github.com/alibaba/p3c',
-        description: '阿里巴巴Java开发手册',
-        icon: 'https://github.com/favicon.ico',
       },
     ],
   },
