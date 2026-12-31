@@ -30,16 +30,22 @@ export const linkGroups: LinkGroup[] = [
         icon: 'https://spring.io/favicon.svg',
       },
       {
+        title: 'AI Agent Handbook',
+        href: 'https://aliyun.github.io/ai-agent-handbook/',
+        description: '开源 Agent 工程手册',
+        icon: 'https://aliyun.github.io/ai-agent-handbook/handbook-ui/assets/mark.svg',
+      },
+      {
+        title: 'FDEChina',
+        href: 'https://fdechina.ai/',
+        description: '连接企业AI转型与真实落地',
+        icon: 'https://fdechina.ai/favicon.svg',
+      },
+      {
         title: 'LangChain4j',
         href: 'https://docs.langchain4j.dev/',
         description: 'Java 的 LLM 应用开发框架',
         icon: 'https://github.com/favicon.ico',
-      },
-      {
-        title: 'Dify',
-        href: 'https://dify.ai',
-        description: '打造生产级Agentic工作流',
-        icon: 'https://framerusercontent.com/images/5DjvEqzd8wAijK6D0yeFokYMteE.svg',
       },
       {
         title: 'MCPWorld',
@@ -54,40 +60,16 @@ export const linkGroups: LinkGroup[] = [
         icon: 'https://www.skills.sh/favicon.ico',
       },
       {
-        title: 'Ollama',
-        href: 'https://ollama.com',
-        description: '用开放模型聊天和构建',
-        icon: 'https://ollama.com/public/icon-64x64.png',
-      },
-      {
         title: 'Hugging Face',
         href: 'https://huggingface.co',
         description: '人工智能社区构建未来',
         icon: 'https://huggingface.co/front/assets/huggingface_logo-noborder.svg',
       },
       {
-        title: 'FDEChina',
-        href: 'https://fdechina.ai/',
-        description: '连接企业AI转型与真实落地',
-        icon: 'https://fdechina.ai/favicon.svg',
-      },
-      {
-        title: 'AI Agent Handbook',
-        href: 'https://aliyun.github.io/ai-agent-handbook/',
-        description: '开源 Agent 工程手册',
-        icon: 'https://aliyun.github.io/ai-agent-handbook/handbook-ui/assets/mark.svg',
-      },
-      {
         title: 'Arena',
         href: 'https://arena.ai/leaderboard/',
         description: '大模型的测评机构',
         icon: 'https://arena.ai/images/favicon-rebrand.svg',
-      },
-      {
-        title: 'AIHOT',
-        href: 'https://aihot.news/',
-        description: '每日精选 AI 热点与大模型资讯',
-        icon: 'https://aihot.news/favicon.ico',
       },
       {
         title: 'Coding Plan 对比',
