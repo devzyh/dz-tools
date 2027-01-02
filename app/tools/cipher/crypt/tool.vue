@@ -120,12 +120,7 @@ generateKey()
         <UButton color="neutral" variant="outline" @click="generateKey">随机</UButton>
       </div>
     </div>
-    <UTextarea
-      v-model="input"
-      :rows="5"
-      placeholder="请输入需要加密或解密的内容"
-      class="fs-grow"
-    />
+    <UTextarea v-model="input" :rows="5" placeholder="请输入需要加密或解密的内容" class="fs-grow" />
     <div class="tool-actions">
       <UButton color="success" @click="encrypt">加密</UButton>
       <UButton color="warning" @click="decrypt">解密</UButton>

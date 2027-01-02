@@ -33,12 +33,7 @@ function copy() {
       <UButton color="warning" @click="decode">Base64解码</UButton>
       <UButton color="neutral" variant="outline" @click="copy">复制</UButton>
     </div>
-    <UTextarea
-      v-model="input"
-      :rows="5"
-      placeholder="请输入需要编码或解码的内容"
-      class="fs-grow"
-    />
+    <UTextarea v-model="input" :rows="5" placeholder="请输入需要编码或解码的内容" class="fs-grow" />
     <UTextarea
       v-model="output"
       :rows="5"

@@ -149,12 +149,7 @@ function escapeHtml(text: string) {
           <div class="section-title">
             匹配详情
             <UBadge variant="outline" size="sm" class="count-tag">{{ matchCount }} 项</UBadge>
-            <UBadge
-              v-if="hasGroups"
-              variant="outline"
-              size="sm"
-              color="warning"
-              class="count-tag"
+            <UBadge v-if="hasGroups" variant="outline" size="sm" color="warning" class="count-tag"
               >{{ totalGroupCount }} 个捕获组</UBadge
             >
           </div>

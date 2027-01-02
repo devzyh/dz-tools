@@ -86,12 +86,7 @@ function copy(value: string) {
       <UCheckbox v-model="uppercase" label="大写" />
       <UButton @click="compute">计算哈希</UButton>
     </div>
-    <UTextarea
-      v-model="input"
-      :rows="5"
-      placeholder="请输入需要计算哈希的文本"
-      class="fs-grow"
-    />
+    <UTextarea v-model="input" :rows="5" placeholder="请输入需要计算哈希的文本" class="fs-grow" />
     <div v-if="results.length" class="hash-results">
       <div v-for="item in results" :key="item.label" class="hash-row">
         <span class="hash-label">{{ item.label }}</span>

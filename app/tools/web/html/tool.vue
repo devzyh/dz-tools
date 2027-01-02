@@ -1,8 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import he from 'he'
-
-const { encode, decode } = he
+import { decode, encode } from 'he'
 
 const input = useCachedText('dz-tools-html-input', '')
 const output = ref('')

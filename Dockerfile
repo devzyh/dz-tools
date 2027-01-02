@@ -1,9 +1,10 @@
 # syntax=docker/dockerfile:1
 
 # ---- builder ----
-FROM node:24-alpine AS builder
+FROM node:26-alpine AS builder
 
-RUN corepack enable && corepack prepare pnpm@9 --activate
+# Node 25+ 不再内置 corepack，直接安装与 package.json packageManager 一致的 pnpm 12
+RUN npm install -g pnpm@12.31.0
 
 WORKDIR /app
 

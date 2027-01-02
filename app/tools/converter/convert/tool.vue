@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import jsYaml from 'js-yaml'
+import { dump, load } from 'js-yaml'
 
 const input = useCachedText('dz-tools-convert-input', '')
 const output = ref('')
@@ -34,7 +34,7 @@ function parse(text: string, format: Format): any {
     case 'json':
       return JSON.parse(text)
     case 'yaml':
-      return jsYaml.load(text)
+      return load(text)
     case 'xml':
       return xmlToJson(text)
     default:
@@ -47,7 +47,7 @@ function stringify(obj: any, format: Format): string {
     case 'json':
       return JSON.stringify(obj, null, 2)
     case 'yaml':
-      return jsYaml.dump(obj, { indent: 2, lineWidth: -1 })
+      return dump(obj, { indent: 2, lineWidth: -1 })
     case 'xml':
       return jsonToXml(obj)
     default:
@@ -158,11 +158,7 @@ function copy() {
       <UButton color="neutral" variant="outline" @click="copy">复制</UButton>
     </div>
     <div class="convert-panels">
-      <UTextarea
-        v-model="input"
-        placeholder="请输入要转换的内容"
-        class="convert-textarea"
-      />
+      <UTextarea v-model="input" placeholder="请输入要转换的内容" class="convert-textarea" />
       <UTextarea
         v-model="output"
         readonly

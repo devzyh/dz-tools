@@ -158,12 +158,7 @@ function copyCode() {
       <UButton color="neutral" variant="outline" @click="swap">交换</UButton>
       <UButton color="neutral" variant="outline" @click="copy">复制</UButton>
     </div>
-    <UTextarea
-      v-model="input"
-      :rows="5"
-      placeholder="请输入需要加密或解密的内容"
-      class="fs-grow"
-    />
+    <UTextarea v-model="input" :rows="5" placeholder="请输入需要加密或解密的内容" class="fs-grow" />
     <div class="key-group">
       <UInput v-model="key" placeholder="请输入加密/解密密钥" />
       <UButton color="neutral" variant="outline" @click="generateKey">随机</UButton>
